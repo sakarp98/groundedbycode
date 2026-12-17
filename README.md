@@ -21,7 +21,7 @@ paper's test periods was checked against public evidence (see `validation/`).
 | `robustness_sweep.py` | 24 threshold settings on both test periods | 5.10 |
 | `cost_tests.py` | Cost totals, sensitivity, airline-cost tests and the worked example | 4.4, 6.1 to 6.4 |
 | `make_figs.py` | Figures 1 and 2 | 5.1, 5.3 |
-| `validation/` | Locked answer keys with SHA-256 checksums, the 2018-2019 search protocol, flag labels and their sources | 5.5 to 5.9 |
+| `validation/` | Locked answer keys with SHA-256 checksums, the 2018-2019 search protocol, and the public-evidence label for each flagged day | 5.5 to 5.9 |
 | `results/` | Outputs of the scripts, as reported in the paper | |
 
 ## Data
@@ -61,8 +61,17 @@ python make_figs.py
 The scripts after `run_period.py` read only `results/` (plus `data/t100` for the sweep), so the
 results can be checked without downloading the on-time data.
 
-Expected headline results: 2015-2017, 32 flagged airline-days, $769.7 million; 2018-2019, 25 flagged
-airline-days, $233.1 million; October 2025 to September 2026, 5 flagged airline-days, $73.9 million.
+Expected output of `run_period.py` (flights counted on airline-days with at least 100 flights):
+
+| Run | Flights | Flagged airline-days | Cost (2024 dollars) |
+|---|---|---|---|
+| `dev_recent` (all 15 months) | 8,784,635 | 28 | $1,851.6 million |
+| `2015_2017` | 17,111,358 | 32 | $769.7 million |
+| `2018_2019` | 14,624,448 | 25 | $233.1 million |
+
+The `dev_recent` run covers three separate periods. `cost_tests.py` splits it: December 2022 to
+January 2023, 10 flags, $897.0 million; July 2024, 13 flags, $880.7 million; October 2025 to
+September 2026 (the recent period), 5 flags, $73.9 million.
 
 ## Validation files
 
