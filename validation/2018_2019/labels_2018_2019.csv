@@ -1,0 +1,26 @@
+Reporting_Airline,FlightDate,label_detail,category,is_it,airline_caused
+HA,2018-02-06,No public explanation found,No public explanation found,0,0
+VX,2018-02-15,Weather,Weather,0,0
+OH,2018-06-15,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+OH,2018-06-16,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+OH,2018-06-17,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+OH,2018-06-18,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+OH,2018-06-19,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+OH,2018-06-20,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+AA,2018-07-24,No public explanation found,No public explanation found,0,0
+NK,2018-08-14,IT outage (found in verification),Confirmed IT outage found during verification,1,1
+F9,2018-09-18,No public explanation found,No public explanation found,0,0
+EV,2018-10-09,Weather,Weather,0,0
+AS,2019-02-05,Weather,Weather,0,0
+AS,2019-02-14,Weather,Weather,0,0
+WN,2019-02-14,"Airline-caused, not IT","Airline-caused, not IT",0,1
+WN,2019-02-21,"Airline-caused, not IT","Airline-caused, not IT",0,1
+WN,2019-02-22,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+WN,2019-04-01,IT outage (answer key),Confirmed IT outage on the locked list,1,1
+HA,2019-06-08,"Airline-caused, not IT","Airline-caused, not IT",0,1
+YV,2019-06-09,"Airline-caused, not IT","Airline-caused, not IT",0,1
+YV,2019-06-10,"Airline-caused, not IT","Airline-caused, not IT",0,1
+YV,2019-08-02,No public explanation found,No public explanation found,0,0
+NK,2019-08-16,No public explanation found,No public explanation found,0,0
+AS,2019-12-21,"Airline-caused, not IT","Airline-caused, not IT",0,1
+NK,2019-12-24,No public explanation found,No public explanation found,0,0

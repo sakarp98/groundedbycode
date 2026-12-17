@@ -1,0 +1,11 @@
+event_id,airline_code,airline,start_date,end_date,tier,what_happened,public_impact,source
+E1,UA,United Airlines,2015-06-02,2015-06-02,minor,Nationwide ground stop under one hour; faulty flight information in dispatch system,About 150 flights affected (United via AP),AP via Christian Science Monitor 2015-07-08; Fortune 2015-06-02
+E2,UA,United Airlines,2015-07-08,2015-07-08,major-delay,Nationwide mainline ground stop about 2 hours; router degraded network connectivity,Thousands of flights delayed (counts vary by source),United statement via CBS/NPR 2015-07-08
+E3,AA,American Airlines,2015-09-17,2015-09-17,moderate,Ground stops at DFW MIA ORD hubs due to computer issues,Not reported,CNBC 2015-09-17; Frequent Business Traveler 2015-09-17
+E4,WN,Southwest Airlines,2015-10-11,2015-10-11,major-delay,Passenger processing (check-in) system outage; software application,About 800 of 3355 flights delayed 15+ min (Southwest via AP),AP via Spokesman-Review 2015-10-12
+E5,AS,Alaska Airlines,2015-10-29,2015-10-29,minor,Computer problem,About 20 flights delayed,AP list via Washington Times 2016-08-08
+E6,WN,Southwest Airlines,2016-07-20,2016-07-24,major-cancel,Router partial failure at data center; backups failed; about 12-hour outage,About 2300 cancellations over four days; est. cost $54M (Southwest investor advisory 2016-08-10),Dallas Morning News 2016-07-25; Insurance Journal 2016-08-12
+E7,DL,Delta Air Lines,2016-08-08,2016-08-11,major-cancel,Power equipment failure at Atlanta data center; systemwide ground stop,About 2300 cancellations over days; Delta said cost about $100M,Delta PR Newswire 2016-08-08; AP via AJC 2017-01-30
+E8,AA;AS;B6;WN;VX,Multiple (Sabre),2016-11-11,2016-11-11,minor,Sabre third-party system outage; brief interruption,AA about 200 delays and 11 cancellations (FlightStats via AP),AP via KSL 2016-11-11
+E9,UA,United Airlines,2017-01-22,2017-01-22,minor,Domestic mainline ground stop about 2.5 hours (evening); weight reporting system,6 cancellations and 200 delays (United via AP),AP via Dallas Morning News 2017-01-23
+E10,DL,Delta Air Lines,2017-01-29,2017-01-30,moderate-cancel,Evening systems outage; domestic ground stop,About 280 cancellations (Delta),Aviation Week 2017-01-30; CNN Money 2017-01-29
